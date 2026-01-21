@@ -44,7 +44,7 @@ nav a{
 .item .item0img{
     margin-top: 10px ;
     background-color: blueviolet;
-    width: calc(100% - 4px);
+    width: 100%;
 }
 @media (max-width:1024px) {
     .item .item0{
@@ -56,4 +56,5 @@ nav a{
 }
 
   
+
 
